@@ -1,0 +1,6 @@
+{
+  "name": "AgentGrowth - AI-Native Commerce",
+  "description": "AI-native agentic commerce engine with autonomous product evaluation, multi-dimensional trade-off matrices, and continuous price watch monitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
